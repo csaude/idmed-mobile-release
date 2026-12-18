@@ -1,5 +1,5 @@
 
-# iDMED Mobile (v2.1.1)
+# iDMED Mobile (v2.2.0)
 
 ## Funcionalidades e Formulários
 
